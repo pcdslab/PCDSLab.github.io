@@ -4,7 +4,7 @@ title: "Systems and methods for patient-specific epileptic seizure prediction"
 nickname: seizure-patent
 authors: "Mohammad, Umair; Saeed, Fahad;"
 year: "2026"
-journal: "US Patent US-12544002-B2"
+journal: "US Patent US12544002B2"
 volume: 
 issue:
 pages: 
@@ -14,8 +14,8 @@ projects: [ML-seizure]
 tags: [patent]
 
 # Text
-fulltext: https://ppubs.uspto.gov/api/patents/html/12544002?source=USPAT&requestToken=eyJzdWIiOiI1ODY2Y2I2YS02ZDc5LTRmMTAtOWI2Ni05YTk3ZjgzNjA5MGEiLCJ2ZXIiOiI0ODcwYTRlMi00YThhLTQ4NzQtOTIyOC01NTE0NjRmNGY0ZmYiLCJleHAiOjB9
-pdf: https://ppubs.uspto.gov/api/pdf/downloadPdf/12544002?requestToken=eyJzdWIiOiI1ODY2Y2I2YS02ZDc5LTRmMTAtOWI2Ni05YTk3ZjgzNjA5MGEiLCJ2ZXIiOiI0ODcwYTRlMi00YThhLTQ4NzQtOTIyOC01NTE0NjRmNGY0ZmYiLCJleHAiOjB9
+fulltext: https://patents.google.com/patent/US12544002B2/
+pdf: 
 pdflink:
 pmcid:
 preprint: 
